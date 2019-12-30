@@ -1,4 +1,4 @@
- This class is an interface represents the set of operations applicable on a node (vertex) in a (directional) weighted graph.
+ This class is an implements represents the set of operations applicable on a node (vertex) in a (directional) weighted graph.
 
 # List of functions:
 
